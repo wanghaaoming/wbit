@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "source": "GitHub Search API",
   "queryCount": 22,
   "groups": [
@@ -14,73 +14,73 @@
           "n": "rea",
           "d": "Reverse engineer anything with agents, from app behavior down to native binaries.",
           "u": "https://github.com/morluto/rea",
-          "t": "★ 475k"
+          "t": "★ 484k"
         },
         {
           "n": "ECC",
           "d": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f",
           "u": "https://github.com/affaan-m/ECC",
-          "t": "★ 309k"
+          "t": "★ 313k"
         },
         {
           "n": "hermes-agent",
           "d": "The agent that grows with you",
           "u": "https://github.com/NousResearch/hermes-agent",
-          "t": "★ 266k"
+          "t": "★ 267k"
         },
         {
           "n": "ponytail",
           "d": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
           "u": "https://github.com/DietrichGebert/ponytail",
-          "t": "★ 197k"
+          "t": "★ 202k"
         },
         {
           "n": "cc-switch",
           "d": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official ",
           "u": "https://github.com/farion1231/cc-switch",
-          "t": "★ 157k"
+          "t": "★ 158k"
         },
         {
           "n": "ui-ux-pro-max-skill",
           "d": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
           "u": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-          "t": "★ 153k"
+          "t": "★ 156k"
         },
         {
           "n": "graphify",
           "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill fo",
           "u": "https://github.com/Graphify-Labs/graphify",
-          "t": "★ 152k"
+          "t": "★ 155k"
         },
         {
           "n": "spec-kit",
           "d": "💫 Toolkit to help you get started with SDD or any other process!",
           "u": "https://github.com/github/spec-kit",
-          "t": "★ 151k"
+          "t": "★ 153k"
         },
         {
           "n": "orca",
           "d": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop,",
           "u": "https://github.com/stablyai/orca",
-          "t": "★ 134k"
+          "t": "★ 147k"
         },
         {
           "n": "caveman",
           "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output,",
           "u": "https://github.com/JuliusBrussee/caveman",
-          "t": "★ 122k"
+          "t": "★ 124k"
         },
         {
           "n": "taste-skill",
           "d": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pa",
           "u": "https://github.com/Leonxlnx/taste-skill",
-          "t": "★ 120k"
+          "t": "★ 123k"
         },
         {
           "n": "agent-skills",
           "d": "Production-grade engineering skills for AI coding agents.",
           "u": "https://github.com/addyosmani/agent-skills",
-          "t": "★ 120k"
+          "t": "★ 122k"
         }
       ]
     },
@@ -107,7 +107,7 @@
           "n": "MetaGPT",
           "d": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
           "u": "https://github.com/FoundationAgents/MetaGPT",
-          "t": "★ 71k"
+          "t": "★ 72k"
         },
         {
           "n": "nanobot",
@@ -155,7 +155,7 @@
           "n": "WeKnora",
           "d": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-m",
           "u": "https://github.com/Tencent/WeKnora",
-          "t": "★ 38k"
+          "t": "★ 39k"
         },
         {
           "n": "agentscope",
@@ -176,7 +176,7 @@
           "n": "n8n",
           "d": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host ",
           "u": "https://github.com/n8n-io/n8n",
-          "t": "★ 212k"
+          "t": "★ 213k"
         },
         {
           "n": "dify",
@@ -185,22 +185,22 @@
           "t": "★ 162k"
         },
         {
+          "n": "open-webui",
+          "d": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+          "u": "https://github.com/open-webui/open-webui",
+          "t": "★ 160k"
+        },
+        {
           "n": "JavaGuide",
           "d": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
           "u": "https://github.com/Snailclimb/JavaGuide",
           "t": "★ 160k"
         },
         {
-          "n": "open-webui",
-          "d": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-          "u": "https://github.com/open-webui/open-webui",
-          "t": "★ 159k"
-        },
-        {
           "n": "Scrapling",
           "d": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, j",
           "u": "https://github.com/D4Vinci/Scrapling",
-          "t": "★ 105k"
+          "t": "★ 107k"
         },
         {
           "n": "worldmonitor",
@@ -257,13 +257,13 @@
           "n": "prompts.chat",
           "d": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
           "u": "https://github.com/f/prompts.chat",
-          "t": "★ 178k"
+          "t": "★ 179k"
         },
         {
           "n": "academic-research-skills",
           "d": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
           "u": "https://github.com/Imbad0202/academic-research-skills",
-          "t": "★ 58k"
+          "t": "★ 59k"
         },
         {
           "n": "CL4R1T4S",
@@ -275,13 +275,13 @@
           "n": "prompt-optimizer",
           "d": "An AI prompt optimizer for writing better prompts and getting better AI results.",
           "u": "https://github.com/linshenkx/prompt-optimizer",
-          "t": "★ 42k"
+          "t": "★ 43k"
         },
         {
           "n": "awesome-copilot",
           "d": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
           "u": "https://github.com/github/awesome-copilot",
-          "t": "★ 41k"
+          "t": "★ 42k"
         },
         {
           "n": "nuwa-skill",
@@ -305,7 +305,7 @@
           "n": "claude-skills",
           "d": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scr",
           "u": "https://github.com/alirezarezvani/claude-skills",
-          "t": "★ 30k"
+          "t": "★ 31k"
         },
         {
           "n": "mlflow",
@@ -320,9 +320,9 @@
           "t": "★ 28k"
         },
         {
-          "n": "opik",
-          "d": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, autom",
-          "u": "https://github.com/comet-ml/opik",
+          "n": "lemo-opuscar",
+          "d": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus ",
+          "u": "https://github.com/lemomo-ai/lemo-opuscar",
           "t": "★ 23k"
         }
       ]
@@ -353,16 +353,16 @@
           "t": "★ 88k"
         },
         {
+          "n": "ai-engineering-from-scratch",
+          "d": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+          "u": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "t": "★ 81k"
+        },
+        {
           "n": "learn-claude-code",
           "d": "Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1",
           "u": "https://github.com/shareAI-lab/learn-claude-code",
           "t": "★ 81k"
-        },
-        {
-          "n": "ai-engineering-from-scratch",
-          "d": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-          "u": "https://github.com/rohitg00/ai-engineering-from-scratch",
-          "t": "★ 80k"
         },
         {
           "n": "awesome-react",
@@ -383,15 +383,15 @@
           "t": "★ 68k"
         },
         {
-          "n": "awesome-flutter",
-          "d": "An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.",
-          "u": "https://github.com/Solido/awesome-flutter",
-          "t": "★ 62k"
-        },
-        {
           "n": "DeepTutor",
           "d": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
           "u": "https://github.com/HKUDS/DeepTutor",
+          "t": "★ 64k"
+        },
+        {
+          "n": "awesome-flutter",
+          "d": "An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.",
+          "u": "https://github.com/Solido/awesome-flutter",
           "t": "★ 62k"
         },
         {
