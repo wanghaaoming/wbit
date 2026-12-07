@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "source": "GitHub Search API",
   "queryCount": 22,
   "groups": [
@@ -12,75 +12,75 @@
       "items": [
         {
           "n": "rea",
-          "d": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+          "d": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https:/",
           "u": "https://github.com/morluto/rea",
-          "t": "★ 484k"
+          "t": "★ 492k"
         },
         {
           "n": "ECC",
           "d": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f",
           "u": "https://github.com/affaan-m/ECC",
-          "t": "★ 313k"
+          "t": "★ 318k"
         },
         {
           "n": "hermes-agent",
           "d": "The agent that grows with you",
           "u": "https://github.com/NousResearch/hermes-agent",
-          "t": "★ 267k"
+          "t": "★ 269k"
         },
         {
           "n": "ponytail",
           "d": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
           "u": "https://github.com/DietrichGebert/ponytail",
-          "t": "★ 202k"
-        },
-        {
-          "n": "cc-switch",
-          "d": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official ",
-          "u": "https://github.com/farion1231/cc-switch",
-          "t": "★ 158k"
-        },
-        {
-          "n": "ui-ux-pro-max-skill",
-          "d": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-          "u": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-          "t": "★ 156k"
-        },
-        {
-          "n": "graphify",
-          "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill fo",
-          "u": "https://github.com/Graphify-Labs/graphify",
-          "t": "★ 155k"
-        },
-        {
-          "n": "spec-kit",
-          "d": "💫 Toolkit to help you get started with SDD or any other process!",
-          "u": "https://github.com/github/spec-kit",
-          "t": "★ 153k"
+          "t": "★ 206k"
         },
         {
           "n": "orca",
           "d": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop,",
           "u": "https://github.com/stablyai/orca",
-          "t": "★ 147k"
+          "t": "★ 162k"
         },
         {
-          "n": "caveman",
-          "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output,",
-          "u": "https://github.com/JuliusBrussee/caveman",
-          "t": "★ 124k"
+          "n": "ui-ux-pro-max-skill",
+          "d": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "u": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "t": "★ 160k"
+        },
+        {
+          "n": "cc-switch",
+          "d": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official ",
+          "u": "https://github.com/farion1231/cc-switch",
+          "t": "★ 160k"
+        },
+        {
+          "n": "graphify",
+          "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill fo",
+          "u": "https://github.com/Graphify-Labs/graphify",
+          "t": "★ 158k"
+        },
+        {
+          "n": "spec-kit",
+          "d": "💫 Toolkit to help you get started with SDD or any other process!",
+          "u": "https://github.com/github/spec-kit",
+          "t": "★ 154k"
+        },
+        {
+          "n": "gstack",
+          "d": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, fo",
+          "u": "https://github.com/garrytan/gstack",
+          "t": "★ 143k"
         },
         {
           "n": "taste-skill",
           "d": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pa",
           "u": "https://github.com/Leonxlnx/taste-skill",
-          "t": "★ 123k"
+          "t": "★ 127k"
         },
         {
-          "n": "agent-skills",
-          "d": "Production-grade engineering skills for AI coding agents.",
-          "u": "https://github.com/addyosmani/agent-skills",
-          "t": "★ 122k"
+          "n": "caveman",
+          "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output,",
+          "u": "https://github.com/JuliusBrussee/caveman",
+          "t": "★ 125k"
         }
       ]
     },
@@ -93,7 +93,7 @@
       "items": [
         {
           "n": "AutoGPT",
-          "d": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so tha",
+          "d": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
           "u": "https://github.com/Significant-Gravitas/AutoGPT",
           "t": "★ 188k"
         },
@@ -113,12 +113,18 @@
           "n": "nanobot",
           "d": "Your lightweight open-source personal agent.",
           "u": "https://github.com/HKUDS/nanobot",
-          "t": "★ 50k"
+          "t": "★ 51k"
         },
         {
           "n": "CowAgent",
           "d": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and know",
           "u": "https://github.com/zhayujie/CowAgent",
+          "t": "★ 48k"
+        },
+        {
+          "n": "LibreChat",
+          "d": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Featu",
+          "u": "https://github.com/LibreChat-AI/LibreChat",
           "t": "★ 48k"
         },
         {
@@ -149,19 +155,13 @@
           "n": "Vibe-Trading",
           "d": "\"Vibe-Trading: Your Personal Trading Agent\"",
           "u": "https://github.com/HKUDS/Vibe-Trading",
-          "t": "★ 39k"
+          "t": "★ 40k"
         },
         {
           "n": "WeKnora",
           "d": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-m",
           "u": "https://github.com/Tencent/WeKnora",
           "t": "★ 39k"
-        },
-        {
-          "n": "agentscope",
-          "d": "Build and run agents you can see, understand and trust.",
-          "u": "https://github.com/agentscope-ai/agentscope",
-          "t": "★ 37k"
         }
       ]
     },
@@ -182,7 +182,7 @@
           "n": "dify",
           "d": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cl",
           "u": "https://github.com/langgenius/dify",
-          "t": "★ 162k"
+          "t": "★ 163k"
         },
         {
           "n": "open-webui",
@@ -200,19 +200,19 @@
           "n": "Scrapling",
           "d": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, j",
           "u": "https://github.com/D4Vinci/Scrapling",
-          "t": "★ 107k"
+          "t": "★ 108k"
         },
         {
           "n": "worldmonitor",
-          "d": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracki",
+          "d": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping ch",
           "u": "https://github.com/koala73/worldmonitor",
-          "t": "★ 91k"
+          "t": "★ 92k"
         },
         {
           "n": "crawl4ai",
           "d": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a ",
           "u": "https://github.com/unclecode/crawl4ai",
-          "t": "★ 88k"
+          "t": "★ 89k"
         },
         {
           "n": "lobehub",
@@ -224,7 +224,7 @@
           "n": "headroom",
           "d": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95%",
           "u": "https://github.com/headroomlabs-ai/headroom",
-          "t": "★ 81k"
+          "t": "★ 82k"
         },
         {
           "n": "private-gpt",
@@ -236,13 +236,13 @@
           "n": "codebase-memory-mcp",
           "d": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with ",
           "u": "https://github.com/DeusData/codebase-memory-mcp",
-          "t": "★ 49k"
+          "t": "★ 50k"
         },
         {
           "n": "playwright-mcp",
           "d": "Playwright MCP server",
           "u": "https://github.com/microsoft/playwright-mcp",
-          "t": "★ 40k"
+          "t": "★ 41k"
         }
       ]
     },
@@ -263,7 +263,7 @@
           "n": "academic-research-skills",
           "d": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
           "u": "https://github.com/Imbad0202/academic-research-skills",
-          "t": "★ 59k"
+          "t": "★ 60k"
         },
         {
           "n": "CL4R1T4S",
@@ -287,7 +287,7 @@
           "n": "nuwa-skill",
           "d": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
           "u": "https://github.com/alchaincyf/nuwa-skill",
-          "t": "★ 39k"
+          "t": "★ 40k"
         },
         {
           "n": "langfuse",
@@ -323,7 +323,7 @@
           "n": "lemo-opuscar",
           "d": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus ",
           "u": "https://github.com/lemomo-ai/lemo-opuscar",
-          "t": "★ 23k"
+          "t": "★ 27k"
         }
       ]
     },
@@ -350,13 +350,13 @@
           "n": "hello-agents",
           "d": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
           "u": "https://github.com/datawhalechina/hello-agents",
-          "t": "★ 88k"
+          "t": "★ 89k"
         },
         {
           "n": "ai-engineering-from-scratch",
           "d": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
           "u": "https://github.com/rohitg00/ai-engineering-from-scratch",
-          "t": "★ 81k"
+          "t": "★ 82k"
         },
         {
           "n": "learn-claude-code",
@@ -368,7 +368,7 @@
           "n": "awesome-react",
           "d": "A collection of awesome things regarding React ecosystem",
           "u": "https://github.com/enaqx/awesome-react",
-          "t": "★ 75k"
+          "t": "★ 76k"
         },
         {
           "n": "up",
@@ -386,7 +386,7 @@
           "n": "DeepTutor",
           "d": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
           "u": "https://github.com/HKUDS/DeepTutor",
-          "t": "★ 64k"
+          "t": "★ 66k"
         },
         {
           "n": "awesome-flutter",
