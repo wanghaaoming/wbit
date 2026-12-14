@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-14",
   "source": "GitHub Search API",
   "queryCount": 22,
   "groups": [
@@ -14,73 +14,73 @@
           "n": "rea",
           "d": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https:/",
           "u": "https://github.com/morluto/rea",
-          "t": "★ 492k"
+          "t": "★ 499k"
         },
         {
           "n": "ECC",
           "d": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f",
           "u": "https://github.com/affaan-m/ECC",
-          "t": "★ 318k"
+          "t": "★ 323k"
         },
         {
           "n": "hermes-agent",
           "d": "The agent that grows with you",
           "u": "https://github.com/NousResearch/hermes-agent",
-          "t": "★ 269k"
+          "t": "★ 272k"
         },
         {
           "n": "ponytail",
           "d": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
           "u": "https://github.com/DietrichGebert/ponytail",
-          "t": "★ 206k"
+          "t": "★ 213k"
         },
         {
           "n": "orca",
           "d": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop,",
           "u": "https://github.com/stablyai/orca",
-          "t": "★ 162k"
+          "t": "★ 183k"
         },
         {
           "n": "ui-ux-pro-max-skill",
           "d": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
           "u": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-          "t": "★ 160k"
+          "t": "★ 164k"
         },
         {
           "n": "cc-switch",
           "d": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official ",
           "u": "https://github.com/farion1231/cc-switch",
-          "t": "★ 160k"
+          "t": "★ 161k"
         },
         {
           "n": "graphify",
           "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill fo",
           "u": "https://github.com/Graphify-Labs/graphify",
-          "t": "★ 158k"
+          "t": "★ 161k"
         },
         {
           "n": "spec-kit",
           "d": "💫 Toolkit to help you get started with SDD or any other process!",
           "u": "https://github.com/github/spec-kit",
-          "t": "★ 154k"
+          "t": "★ 156k"
         },
         {
           "n": "gstack",
           "d": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, fo",
           "u": "https://github.com/garrytan/gstack",
-          "t": "★ 143k"
+          "t": "★ 144k"
         },
         {
           "n": "taste-skill",
           "d": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pa",
           "u": "https://github.com/Leonxlnx/taste-skill",
-          "t": "★ 127k"
+          "t": "★ 129k"
         },
         {
           "n": "caveman",
           "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output,",
           "u": "https://github.com/JuliusBrussee/caveman",
-          "t": "★ 125k"
+          "t": "★ 127k"
         }
       ]
     },
@@ -95,7 +95,7 @@
           "n": "AutoGPT",
           "d": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
           "u": "https://github.com/Significant-Gravitas/AutoGPT",
-          "t": "★ 188k"
+          "t": "★ 189k"
         },
         {
           "n": "deer-flow",
@@ -131,19 +131,25 @@
           "n": "GPT_API_free",
           "d": "免费大模型API，支持免费调用GPT、DeepSeek等主流模型，免费额度10000点，每日刷新！另付费价格最低官方1-2折！",
           "u": "https://github.com/chatanywhere/GPT_API_free",
-          "t": "★ 47k"
+          "t": "★ 48k"
         },
         {
           "n": "agents",
           "d": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and",
           "u": "https://github.com/wshobson/agents",
-          "t": "★ 43k"
+          "t": "★ 44k"
         },
         {
           "n": "BettaFish",
           "d": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
           "u": "https://github.com/666ghj/BettaFish",
           "t": "★ 43k"
+        },
+        {
+          "n": "ARTEX",
+          "d": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community contin",
+          "u": "https://github.com/BaaRai/ARTEX",
+          "t": "★ 41k"
         },
         {
           "n": "tidb",
@@ -156,12 +162,6 @@
           "d": "\"Vibe-Trading: Your Personal Trading Agent\"",
           "u": "https://github.com/HKUDS/Vibe-Trading",
           "t": "★ 40k"
-        },
-        {
-          "n": "WeKnora",
-          "d": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-m",
-          "u": "https://github.com/Tencent/WeKnora",
-          "t": "★ 39k"
         }
       ]
     },
@@ -176,7 +176,7 @@
           "n": "n8n",
           "d": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host ",
           "u": "https://github.com/n8n-io/n8n",
-          "t": "★ 213k"
+          "t": "★ 214k"
         },
         {
           "n": "dify",
@@ -188,7 +188,7 @@
           "n": "open-webui",
           "d": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
           "u": "https://github.com/open-webui/open-webui",
-          "t": "★ 160k"
+          "t": "★ 161k"
         },
         {
           "n": "JavaGuide",
@@ -200,13 +200,13 @@
           "n": "Scrapling",
           "d": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, j",
           "u": "https://github.com/D4Vinci/Scrapling",
-          "t": "★ 108k"
+          "t": "★ 109k"
         },
         {
           "n": "worldmonitor",
           "d": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping ch",
           "u": "https://github.com/koala73/worldmonitor",
-          "t": "★ 92k"
+          "t": "★ 95k"
         },
         {
           "n": "crawl4ai",
@@ -218,7 +218,7 @@
           "n": "lobehub",
           "d": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themse",
           "u": "https://github.com/lobehub/lobehub",
-          "t": "★ 86k"
+          "t": "★ 87k"
         },
         {
           "n": "headroom",
@@ -257,13 +257,13 @@
           "n": "prompts.chat",
           "d": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos",
           "u": "https://github.com/f/prompts.chat",
-          "t": "★ 179k"
+          "t": "★ 180k"
         },
         {
           "n": "academic-research-skills",
           "d": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
           "u": "https://github.com/Imbad0202/academic-research-skills",
-          "t": "★ 60k"
+          "t": "★ 61k"
         },
         {
           "n": "CL4R1T4S",
@@ -275,7 +275,7 @@
           "n": "prompt-optimizer",
           "d": "An AI prompt optimizer for writing better prompts and getting better AI results.",
           "u": "https://github.com/linshenkx/prompt-optimizer",
-          "t": "★ 43k"
+          "t": "★ 44k"
         },
         {
           "n": "awesome-copilot",
@@ -293,19 +293,25 @@
           "n": "langfuse",
           "d": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on Op",
           "u": "https://github.com/langfuse/langfuse",
-          "t": "★ 38k"
+          "t": "★ 39k"
         },
         {
           "n": "awesome-gpt-image-2",
           "d": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。",
           "u": "https://github.com/freestylefly/awesome-gpt-image-2",
-          "t": "★ 36k"
+          "t": "★ 37k"
         },
         {
           "n": "claude-skills",
           "d": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scr",
           "u": "https://github.com/alirezarezvani/claude-skills",
           "t": "★ 31k"
+        },
+        {
+          "n": "lemo-opuscar",
+          "d": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus ",
+          "u": "https://github.com/lemomo-ai/lemo-opuscar",
+          "t": "★ 30k"
         },
         {
           "n": "mlflow",
@@ -318,12 +324,6 @@
           "d": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, C",
           "u": "https://github.com/promptfoo/promptfoo",
           "t": "★ 28k"
-        },
-        {
-          "n": "lemo-opuscar",
-          "d": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus ",
-          "u": "https://github.com/lemomo-ai/lemo-opuscar",
-          "t": "★ 27k"
         }
       ]
     },
@@ -338,7 +338,7 @@
           "n": "developer-roadmap",
           "d": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
           "u": "https://github.com/nilbuild/developer-roadmap",
-          "t": "★ 373k"
+          "t": "★ 374k"
         },
         {
           "n": "Web-Dev-For-Beginners",
@@ -350,19 +350,19 @@
           "n": "hello-agents",
           "d": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
           "u": "https://github.com/datawhalechina/hello-agents",
-          "t": "★ 89k"
+          "t": "★ 90k"
         },
         {
           "n": "ai-engineering-from-scratch",
           "d": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
           "u": "https://github.com/rohitg00/ai-engineering-from-scratch",
-          "t": "★ 82k"
+          "t": "★ 83k"
         },
         {
           "n": "learn-claude-code",
           "d": "Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1",
           "u": "https://github.com/shareAI-lab/learn-claude-code",
-          "t": "★ 81k"
+          "t": "★ 82k"
         },
         {
           "n": "awesome-react",
@@ -372,7 +372,7 @@
         },
         {
           "n": "up",
-          "d": "人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI",
+          "d": "中英双语终身学习指南：英语学习、AI 协作、真实项目与成长证据。",
           "u": "https://github.com/byoungd/up",
           "t": "★ 71k"
         },
@@ -384,9 +384,9 @@
         },
         {
           "n": "DeepTutor",
-          "d": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+          "d": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
           "u": "https://github.com/HKUDS/DeepTutor",
-          "t": "★ 66k"
+          "t": "★ 67k"
         },
         {
           "n": "awesome-flutter",
